@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Jaehyuk
+# 👋 Hi, I'm Jaehyeok
 
 🔥 Backend Developer
 
