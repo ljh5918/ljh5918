@@ -54,6 +54,3 @@
 
 ---
 
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ljh5918" alt="ljh5918's GitHub streak" />
-</p>
